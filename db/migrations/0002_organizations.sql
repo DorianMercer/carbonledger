@@ -1,0 +1,7 @@
+CREATE TABLE organizations (
+  id BIGSERIAL PRIMARY KEY,
+  name TEXT NOT NULL,
+  slug TEXT NOT NULL UNIQUE,
+  base_year INT NOT NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
