@@ -17,4 +17,8 @@ function get(store, id) {
   return store.get('reporting_periods', id);
 }
 
-module.exports = { create, get };
+function list(store) {
+  return store.all('reporting_periods');
+}
+
+module.exports = { create, get, list };
