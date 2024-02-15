@@ -21,4 +21,8 @@ function list(store) {
   return store.all('reporting_periods');
 }
 
-module.exports = { create, get, list };
+function byOrg(store, orgId) {
+  return store.find('reporting_periods', (p) => p.org_id === orgId);
+}
+
+module.exports = { create, get, list, byOrg };
