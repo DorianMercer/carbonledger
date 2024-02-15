@@ -25,4 +25,8 @@ function byOrg(store, orgId) {
   return store.find('reporting_periods', (p) => p.org_id === orgId);
 }
 
-module.exports = { create, get, list, byOrg };
+function byLabel(store, label) {
+  return store.findOne('reporting_periods', (p) => p.label === label);
+}
+
+module.exports = { create, get, list, byOrg, byLabel };
