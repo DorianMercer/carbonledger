@@ -1,0 +1,20 @@
+'use strict';
+
+// Repository for `reporting_periods`.
+function create(store, data) {
+  return store.insert('reporting_periods', {
+    org_id: data.org_id,
+    label: data.label,
+    kind: data.kind,
+    starts: data.starts,
+    ends: data.ends,
+    status: data.status,
+    createdAt: data.createdAt || new Date().toISOString(),
+  });
+}
+
+function get(store, id) {
+  return store.get('reporting_periods', id);
+}
+
+module.exports = { create, get };
