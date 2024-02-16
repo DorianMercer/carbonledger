@@ -29,4 +29,8 @@ function byLabel(store, label) {
   return store.findOne('reporting_periods', (p) => p.label === label);
 }
 
-module.exports = { create, get, list, byOrg, byLabel };
+function update(store, id, patch) {
+  return store.update('reporting_periods', id, patch);
+}
+
+module.exports = { create, get, list, byOrg, byLabel, update };
