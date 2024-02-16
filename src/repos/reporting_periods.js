@@ -33,4 +33,8 @@ function update(store, id, patch) {
   return store.update('reporting_periods', id, patch);
 }
 
-module.exports = { create, get, list, byOrg, byLabel, update };
+function remove(store, id) {
+  return store.remove('reporting_periods', id);
+}
+
+module.exports = { create, get, list, byOrg, byLabel, update, remove };
