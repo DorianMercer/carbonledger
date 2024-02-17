@@ -14,4 +14,8 @@ function get(store, id) {
   return store.get('source_categories', id);
 }
 
-module.exports = { create, get };
+function list(store) {
+  return store.all('source_categories');
+}
+
+module.exports = { create, get, list };
