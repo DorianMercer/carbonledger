@@ -22,4 +22,8 @@ function byCode(store, code) {
   return store.findOne('source_categories', (c) => c.code === code);
 }
 
-module.exports = { create, get, list, byCode };
+function update(store, id, patch) {
+  return store.update('source_categories', id, patch);
+}
+
+module.exports = { create, get, list, byCode, update };
