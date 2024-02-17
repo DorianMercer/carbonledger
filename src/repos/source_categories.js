@@ -18,4 +18,8 @@ function list(store) {
   return store.all('source_categories');
 }
 
-module.exports = { create, get, list };
+function byCode(store, code) {
+  return store.findOne('source_categories', (c) => c.code === code);
+}
+
+module.exports = { create, get, list, byCode };
