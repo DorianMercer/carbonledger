@@ -1,0 +1,6 @@
+CREATE TABLE source_categories (
+  id BIGSERIAL PRIMARY KEY,
+  code TEXT NOT NULL UNIQUE,
+  name TEXT NOT NULL,
+  scope INT NOT NULL DEFAULT 1
+);
