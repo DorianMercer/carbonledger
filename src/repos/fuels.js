@@ -28,4 +28,8 @@ function update(store, id, patch) {
   return store.update('fuels', id, patch);
 }
 
-module.exports = { create, get, list, byCode, update };
+function remove(store, id) {
+  return store.remove('fuels', id);
+}
+
+module.exports = { create, get, list, byCode, update, remove };
