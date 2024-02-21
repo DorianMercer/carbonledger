@@ -20,4 +20,8 @@ function list(store) {
   return store.all('fuels');
 }
 
-module.exports = { create, get, list };
+function byCode(store, code) {
+  return store.findOne('fuels', (f) => f.code === code);
+}
+
+module.exports = { create, get, list, byCode };
