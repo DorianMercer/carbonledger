@@ -15,4 +15,8 @@ function get(store, id) {
   return store.get('gwp_sets', id);
 }
 
-module.exports = { create, get };
+function list(store) {
+  return store.all('gwp_sets');
+}
+
+module.exports = { create, get, list };
