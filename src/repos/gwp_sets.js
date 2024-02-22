@@ -19,4 +19,8 @@ function list(store) {
   return store.all('gwp_sets');
 }
 
-module.exports = { create, get, list };
+function byName(store, name) {
+  return store.findOne('gwp_sets', (g) => g.name === name);
+}
+
+module.exports = { create, get, list, byName };
