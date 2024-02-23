@@ -27,4 +27,8 @@ function update(store, id, patch) {
   return store.update('gwp_sets', id, patch);
 }
 
-module.exports = { create, get, list, byName, update };
+function remove(store, id) {
+  return store.remove('gwp_sets', id);
+}
+
+module.exports = { create, get, list, byName, update, remove };
