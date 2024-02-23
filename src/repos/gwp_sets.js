@@ -23,4 +23,8 @@ function byName(store, name) {
   return store.findOne('gwp_sets', (g) => g.name === name);
 }
 
-module.exports = { create, get, list, byName };
+function update(store, id, patch) {
+  return store.update('gwp_sets', id, patch);
+}
+
+module.exports = { create, get, list, byName, update };
