@@ -15,4 +15,8 @@ function get(store, id) {
   return store.get('factor_sources', id);
 }
 
-module.exports = { create, get };
+function list(store) {
+  return store.all('factor_sources');
+}
+
+module.exports = { create, get, list };
