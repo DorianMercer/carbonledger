@@ -19,4 +19,8 @@ function list(store) {
   return store.all('factor_sources');
 }
 
-module.exports = { create, get, list };
+function byCode(store, code) {
+  return store.findOne('factor_sources', (s) => s.code === code);
+}
+
+module.exports = { create, get, list, byCode };
