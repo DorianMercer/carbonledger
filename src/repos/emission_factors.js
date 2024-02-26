@@ -21,4 +21,8 @@ function list(store) {
   return store.all('emission_factors');
 }
 
-module.exports = { create, get, list };
+function byFuel(store, fuelId) {
+  return store.find('emission_factors', (e) => e.fuel_id === fuelId);
+}
+
+module.exports = { create, get, list, byFuel };
