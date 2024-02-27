@@ -29,4 +29,8 @@ function update(store, id, patch) {
   return store.update('emission_factors', id, patch);
 }
 
-module.exports = { create, get, list, byFuel, update };
+function remove(store, id) {
+  return store.remove('emission_factors', id);
+}
+
+module.exports = { create, get, list, byFuel, update, remove };
