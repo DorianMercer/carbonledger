@@ -18,4 +18,8 @@ function list(store) {
   return store.all('refrigerants');
 }
 
-module.exports = { create, get, list };
+function byCode(store, code) {
+  return store.findOne('refrigerants', (r) => r.code === code);
+}
+
+module.exports = { create, get, list, byCode };
