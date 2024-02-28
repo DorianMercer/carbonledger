@@ -22,4 +22,8 @@ function byCode(store, code) {
   return store.findOne('refrigerants', (r) => r.code === code);
 }
 
-module.exports = { create, get, list, byCode };
+function update(store, id, patch) {
+  return store.update('refrigerants', id, patch);
+}
+
+module.exports = { create, get, list, byCode, update };
