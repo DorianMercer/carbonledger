@@ -1,0 +1,6 @@
+CREATE TABLE refrigerants (
+  id BIGSERIAL PRIMARY KEY,
+  code TEXT NOT NULL UNIQUE,
+  name TEXT NOT NULL,
+  gwp NUMERIC NOT NULL
+);
