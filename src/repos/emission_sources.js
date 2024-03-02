@@ -19,4 +19,8 @@ function list(store) {
   return store.all('emission_sources');
 }
 
-module.exports = { create, get, list };
+function byFacility(store, facilityId) {
+  return store.find('emission_sources', (s) => s.facility_id === facilityId);
+}
+
+module.exports = { create, get, list, byFacility };
