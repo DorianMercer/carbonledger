@@ -15,4 +15,8 @@ function get(store, id) {
   return store.get('emission_sources', id);
 }
 
-module.exports = { create, get };
+function list(store) {
+  return store.all('emission_sources');
+}
+
+module.exports = { create, get, list };
