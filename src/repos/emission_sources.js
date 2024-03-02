@@ -1,0 +1,18 @@
+'use strict';
+
+// Repository for `emission_sources`.
+function create(store, data) {
+  return store.insert('emission_sources', {
+    facility_id: data.facility_id,
+    category_id: data.category_id,
+    name: data.name,
+    unit: data.unit,
+    createdAt: data.createdAt || new Date().toISOString(),
+  });
+}
+
+function get(store, id) {
+  return store.get('emission_sources', id);
+}
+
+module.exports = { create, get };
