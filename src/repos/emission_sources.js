@@ -23,4 +23,8 @@ function byFacility(store, facilityId) {
   return store.find('emission_sources', (s) => s.facility_id === facilityId);
 }
 
-module.exports = { create, get, list, byFacility };
+function update(store, id, patch) {
+  return store.update('emission_sources', id, patch);
+}
+
+module.exports = { create, get, list, byFacility, update };
