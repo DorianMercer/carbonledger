@@ -18,4 +18,8 @@ function list(store) {
   return store.all('meters');
 }
 
-module.exports = { create, get, list };
+function bySource(store, sourceId) {
+  return store.find('meters', (m) => m.source_id === sourceId);
+}
+
+module.exports = { create, get, list, bySource };
