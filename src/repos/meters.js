@@ -22,4 +22,8 @@ function bySource(store, sourceId) {
   return store.find('meters', (m) => m.source_id === sourceId);
 }
 
-module.exports = { create, get, list, bySource };
+function update(store, id, patch) {
+  return store.update('meters', id, patch);
+}
+
+module.exports = { create, get, list, bySource, update };
