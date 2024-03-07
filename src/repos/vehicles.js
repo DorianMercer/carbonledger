@@ -19,4 +19,8 @@ function list(store) {
   return store.all('vehicles');
 }
 
-module.exports = { create, get, list };
+function byFacility(store, facilityId) {
+  return store.find('vehicles', (v) => v.facility_id === facilityId);
+}
+
+module.exports = { create, get, list, byFacility };
