@@ -23,4 +23,8 @@ function byFacility(store, facilityId) {
   return store.find('vehicles', (v) => v.facility_id === facilityId);
 }
 
-module.exports = { create, get, list, byFacility };
+function update(store, id, patch) {
+  return store.update('vehicles', id, patch);
+}
+
+module.exports = { create, get, list, byFacility, update };
