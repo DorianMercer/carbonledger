@@ -16,4 +16,8 @@ function get(store, id) {
   return store.get('data_connectors', id);
 }
 
-module.exports = { create, get };
+function list(store) {
+  return store.all('data_connectors');
+}
+
+module.exports = { create, get, list };
