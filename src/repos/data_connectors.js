@@ -24,4 +24,8 @@ function byOrg(store, orgId) {
   return store.find('data_connectors', (c) => c.org_id === orgId && c.active);
 }
 
-module.exports = { create, get, list, byOrg };
+function update(store, id, patch) {
+  return store.update('data_connectors', id, patch);
+}
+
+module.exports = { create, get, list, byOrg, update };
