@@ -20,4 +20,8 @@ function list(store) {
   return store.all('data_connectors');
 }
 
-module.exports = { create, get, list };
+function byOrg(store, orgId) {
+  return store.find('data_connectors', (c) => c.org_id === orgId && c.active);
+}
+
+module.exports = { create, get, list, byOrg };
