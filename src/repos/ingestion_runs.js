@@ -29,4 +29,8 @@ function update(store, id, patch) {
   return store.update('ingestion_runs', id, patch);
 }
 
-module.exports = { create, get, list, byConnector, update };
+function remove(store, id) {
+  return store.remove('ingestion_runs', id);
+}
+
+module.exports = { create, get, list, byConnector, update, remove };
