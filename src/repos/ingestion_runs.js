@@ -25,4 +25,8 @@ function byConnector(store, connectorId) {
   return store.find('ingestion_runs', (r) => r.connector_id === connectorId);
 }
 
-module.exports = { create, get, list, byConnector };
+function update(store, id, patch) {
+  return store.update('ingestion_runs', id, patch);
+}
+
+module.exports = { create, get, list, byConnector, update };
