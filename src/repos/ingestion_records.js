@@ -20,4 +20,8 @@ function list(store) {
   return store.all('ingestion_records');
 }
 
-module.exports = { create, get, list };
+function byRun(store, runId) {
+  return store.find('ingestion_records', (r) => r.run_id === runId);
+}
+
+module.exports = { create, get, list, byRun };
