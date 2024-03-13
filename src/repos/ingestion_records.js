@@ -16,4 +16,8 @@ function get(store, id) {
   return store.get('ingestion_records', id);
 }
 
-module.exports = { create, get };
+function list(store) {
+  return store.all('ingestion_records');
+}
+
+module.exports = { create, get, list };
