@@ -28,4 +28,8 @@ function byFingerprint(store, fp) {
   return store.findOne('ingestion_records', (r) => r.fingerprint === fp);
 }
 
-module.exports = { create, get, list, byRun, byFingerprint };
+function update(store, id, patch) {
+  return store.update('ingestion_records', id, patch);
+}
+
+module.exports = { create, get, list, byRun, byFingerprint, update };
