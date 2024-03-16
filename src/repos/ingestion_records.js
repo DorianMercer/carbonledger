@@ -24,4 +24,8 @@ function byRun(store, runId) {
   return store.find('ingestion_records', (r) => r.run_id === runId);
 }
 
-module.exports = { create, get, list, byRun };
+function byFingerprint(store, fp) {
+  return store.findOne('ingestion_records', (r) => r.fingerprint === fp);
+}
+
+module.exports = { create, get, list, byRun, byFingerprint };
