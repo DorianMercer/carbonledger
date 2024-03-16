@@ -32,4 +32,8 @@ function update(store, id, patch) {
   return store.update('ingestion_records', id, patch);
 }
 
-module.exports = { create, get, list, byRun, byFingerprint, update };
+function remove(store, id) {
+  return store.remove('ingestion_records', id);
+}
+
+module.exports = { create, get, list, byRun, byFingerprint, update, remove };
