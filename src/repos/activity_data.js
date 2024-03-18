@@ -22,4 +22,8 @@ function list(store) {
   return store.all('activity_data');
 }
 
-module.exports = { create, get, list };
+function byPeriod(store, periodId) {
+  return store.find('activity_data', (a) => a.period_id === periodId);
+}
+
+module.exports = { create, get, list, byPeriod };
