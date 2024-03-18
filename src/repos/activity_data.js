@@ -18,4 +18,8 @@ function get(store, id) {
   return store.get('activity_data', id);
 }
 
-module.exports = { create, get };
+function list(store) {
+  return store.all('activity_data');
+}
+
+module.exports = { create, get, list };
