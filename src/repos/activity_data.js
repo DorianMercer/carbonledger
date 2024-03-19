@@ -34,4 +34,8 @@ function update(store, id, patch) {
   return store.update('activity_data', id, patch);
 }
 
-module.exports = { create, get, list, byPeriod, bySource, update };
+function remove(store, id) {
+  return store.remove('activity_data', id);
+}
+
+module.exports = { create, get, list, byPeriod, bySource, update, remove };
