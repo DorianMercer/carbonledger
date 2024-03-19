@@ -30,4 +30,8 @@ function bySource(store, sourceId) {
   return store.find('activity_data', (a) => a.source_id === sourceId);
 }
 
-module.exports = { create, get, list, byPeriod, bySource };
+function update(store, id, patch) {
+  return store.update('activity_data', id, patch);
+}
+
+module.exports = { create, get, list, byPeriod, bySource, update };
