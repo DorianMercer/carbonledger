@@ -21,4 +21,8 @@ function list(store) {
   return store.all('calculations');
 }
 
-module.exports = { create, get, list };
+function byPeriod(store, periodId) {
+  return store.find('calculations', (c) => c.period_id === periodId);
+}
+
+module.exports = { create, get, list, byPeriod };
