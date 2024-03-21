@@ -25,4 +25,8 @@ function byPeriod(store, periodId) {
   return store.find('calculations', (c) => c.period_id === periodId);
 }
 
-module.exports = { create, get, list, byPeriod };
+function update(store, id, patch) {
+  return store.update('calculations', id, patch);
+}
+
+module.exports = { create, get, list, byPeriod, update };
