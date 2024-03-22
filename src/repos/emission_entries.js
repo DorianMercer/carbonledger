@@ -19,4 +19,8 @@ function list(store) {
   return store.all('emission_entries');
 }
 
-module.exports = { create, get, list };
+function byPeriod(store, periodId) {
+  return store.find('emission_entries', (e) => e.period_id === periodId);
+}
+
+module.exports = { create, get, list, byPeriod };
