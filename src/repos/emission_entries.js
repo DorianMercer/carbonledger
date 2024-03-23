@@ -23,4 +23,8 @@ function byPeriod(store, periodId) {
   return store.find('emission_entries', (e) => e.period_id === periodId);
 }
 
-module.exports = { create, get, list, byPeriod };
+function update(store, id, patch) {
+  return store.update('emission_entries', id, patch);
+}
+
+module.exports = { create, get, list, byPeriod, update };
