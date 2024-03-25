@@ -1,0 +1,19 @@
+'use strict';
+
+// Repository for `reports`.
+function create(store, data) {
+  return store.insert('reports', {
+    org_id: data.org_id,
+    period_id: data.period_id,
+    title: data.title,
+    total_co2e_kg: data.total_co2e_kg,
+    status: data.status,
+    createdAt: data.createdAt || new Date().toISOString(),
+  });
+}
+
+function get(store, id) {
+  return store.get('reports', id);
+}
+
+module.exports = { create, get };
