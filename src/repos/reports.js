@@ -20,4 +20,8 @@ function list(store) {
   return store.all('reports');
 }
 
-module.exports = { create, get, list };
+function byOrg(store, orgId) {
+  return store.find('reports', (r) => r.org_id === orgId);
+}
+
+module.exports = { create, get, list, byOrg };
