@@ -1,0 +1,7 @@
+CREATE TABLE report_lines (
+  id BIGSERIAL PRIMARY KEY,
+  report_id BIGINT NOT NULL REFERENCES reports(id),
+  label TEXT NOT NULL,
+  co2e_kg NUMERIC NOT NULL,
+  pct NUMERIC NOT NULL DEFAULT 0
+);
