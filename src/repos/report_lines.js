@@ -1,0 +1,18 @@
+'use strict';
+
+// Repository for `report_lines`.
+function create(store, data) {
+  return store.insert('report_lines', {
+    report_id: data.report_id,
+    label: data.label,
+    co2e_kg: data.co2e_kg,
+    pct: data.pct,
+    createdAt: data.createdAt || new Date().toISOString(),
+  });
+}
+
+function get(store, id) {
+  return store.get('report_lines', id);
+}
+
+module.exports = { create, get };
