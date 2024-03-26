@@ -24,4 +24,8 @@ function byOrg(store, orgId) {
   return store.find('reports', (r) => r.org_id === orgId);
 }
 
-module.exports = { create, get, list, byOrg };
+function update(store, id, patch) {
+  return store.update('reports', id, patch);
+}
+
+module.exports = { create, get, list, byOrg, update };
