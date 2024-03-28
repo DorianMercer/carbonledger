@@ -19,4 +19,8 @@ function list(store) {
   return store.all('report_lines');
 }
 
-module.exports = { create, get, list };
+function byReport(store, reportId) {
+  return store.find('report_lines', (l) => l.report_id === reportId);
+}
+
+module.exports = { create, get, list, byReport };
