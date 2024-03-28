@@ -23,4 +23,8 @@ function byReport(store, reportId) {
   return store.find('report_lines', (l) => l.report_id === reportId);
 }
 
-module.exports = { create, get, list, byReport };
+function update(store, id, patch) {
+  return store.update('report_lines', id, patch);
+}
+
+module.exports = { create, get, list, byReport, update };
