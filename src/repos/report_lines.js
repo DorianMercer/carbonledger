@@ -15,4 +15,8 @@ function get(store, id) {
   return store.get('report_lines', id);
 }
 
-module.exports = { create, get };
+function list(store) {
+  return store.all('report_lines');
+}
+
+module.exports = { create, get, list };
