@@ -27,4 +27,8 @@ function update(store, id, patch) {
   return store.update('report_lines', id, patch);
 }
 
-module.exports = { create, get, list, byReport, update };
+function remove(store, id) {
+  return store.remove('report_lines', id);
+}
+
+module.exports = { create, get, list, byReport, update, remove };
