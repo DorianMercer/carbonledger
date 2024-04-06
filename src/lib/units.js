@@ -5,4 +5,8 @@ function toBase(value, unit) {
   if (!(unit in TO_BASE)) throw new Error('unknown unit: ' + unit);
   return Number(value) * TO_BASE[unit];
 }
-module.exports = { toBase, TO_BASE };
+function fromBase(value, unit) {
+  if (!(unit in TO_BASE)) throw new Error('unknown unit: ' + unit);
+  return Number(value) / TO_BASE[unit];
+}
+module.exports = { toBase, fromBase, TO_BASE };
