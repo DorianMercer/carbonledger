@@ -10,4 +10,7 @@ const LIBRARY = {
 function lookup(code) {
   return LIBRARY[code] || null;
 }
-module.exports = { LIBRARY, lookup };
+function codes() {
+  return Object.keys(LIBRARY);
+}
+module.exports = { LIBRARY, lookup, codes };
