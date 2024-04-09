@@ -11,4 +11,7 @@ function monthsOf(year) {
 function quartersOf(year) {
   return [1, 2, 3, 4].map((q) => ({ label: year + '-Q' + q, kind: 'quarter' }));
 }
-module.exports = { monthsOf, quartersOf };
+function isInPeriod(date, period) {
+  return date >= period.starts && date <= period.ends;
+}
+module.exports = { monthsOf, quartersOf, isInPeriod };
