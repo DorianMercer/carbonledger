@@ -8,4 +8,7 @@ function toGhgProtocol(report, lines) {
     categories: lines.map((l) => ({ name: l.label, tco2e: Math.round((l.co2e_kg / 1000) * 100) / 100 })),
   };
 }
-module.exports = { toGhgProtocol };
+function toCdp(report) {
+  return { C6_1: Math.round((report.total_co2e_kg / 1000) * 100) / 100 };
+}
+module.exports = { toGhgProtocol, toCdp };
