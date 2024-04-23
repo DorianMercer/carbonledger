@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 36" width="160" height="36">
+  <circle cx="18" cy="18" r="13" fill="#059669"/>
+  <path d="M18 9c-5 4-5 11 0 18 5-7 5-14 0-18z" fill="#a7f3d0"/>
+  <text x="40" y="24" font-family="Segoe UI, Arial" font-size="18" font-weight="800" fill="#064e3b">Carbon<tspan fill="#059669">Ledger</tspan></text>
+</svg>
