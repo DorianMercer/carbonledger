@@ -1,0 +1,7 @@
+openapi: 3.0.0
+info: { title: CarbonLedger API, version: 1.3.0 }
+paths:
+  /v1/reports/{id}:
+    get: { summary: Fetch a periodic report with its lines, responses: { '200': { description: ok } } }
+  /v1/ingest/{connectorId}:
+    post: { summary: Ingest scraped rows through a connector, responses: { '202': { description: accepted } } }
